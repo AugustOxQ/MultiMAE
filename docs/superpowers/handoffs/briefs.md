@@ -48,3 +48,11 @@
 - Handoff: docs/superpowers/handoffs/2026-12-02-r1-mae-lit-handoff.md
 - New chat: tab 'r1 mae lit', session 202dd3b4-4587-49cf-9a7d-533a774bbc8b
 
+[brief] MultiMAE: r1 decide 4 -> r1 decide 5 (2026-12-02 09:09 Amsterdam)
+- Done: two of three exploratory runs; both hit or miss their pre-set stop signs clearly (numbers in the private state note).
+- State: the third run is built and smoke-tested on CPU, not yet run; its image cache and GPU smoke come first.
+- Next: cache, GPU smoke, night run from 19:00 (done by 11:00); then reports, then decision B.
+- Blocked: nothing.
+- Handoff: docs/superpowers/handoffs/2026-12-02-r1-decide-5-handoff.md
+- New chat: tab 'r1 decide 5', session fd617129-b51d-485e-a9ed-617bc5a6734b
+
