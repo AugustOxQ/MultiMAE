@@ -56,3 +56,11 @@
 - Handoff: docs/superpowers/handoffs/2026-12-02-r1-decide-5-handoff.md
 - New chat: tab 'r1 decide 5', session fd617129-b51d-485e-a9ed-617bc5a6734b
 
+[brief] MultiMAE: r1 decide 5 -> r1 decide 6 (2026-12-02 09:43 Amsterdam)
+- Done: run 3's image cache and GPU smoke; reports of runs 1 and 2; code of two follow-up checks of run 1.
+- State: run 3 ready, about 3.5 h, heavy; NOT queued. The two checks are built and CPU-smoked, not reviewed, not run.
+- Next: review and run both checks (light, today); queue run 3 at 19:00; reports; then the user's reading and decision B.
+- Blocked: the user's reading of runs 1 and 2 waits for the two checks.
+- Handoff: docs/superpowers/handoffs/2026-12-02-r1-decide-6-handoff.md
+- New chat: tab 'r1 decide 6', session 9b83001d-f3c1-48d6-851c-0f16a7254e92
+
