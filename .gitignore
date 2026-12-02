@@ -177,3 +177,6 @@ cursor_tmp_file/
 
 # Ongoing papers and unpublished ideas never go public (public repo, double-blind; own private git repo)
 docs/paper/
+
+# PDF copies of reports for reading on other devices (may hold private notes)
+pdf/
