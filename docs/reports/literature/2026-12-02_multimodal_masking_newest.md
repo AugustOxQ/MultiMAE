@@ -4,6 +4,11 @@ Date: 2026-12-02 (Amsterdam). Research-loop step 3, phase 1 of the multimodal ma
 
 **arXiv ids.** The arXiv API (`export.arxiv.org/api/query`) refused every call (HTTP 403). Fifteen ids were checked through their arxiv.org/abs pages instead: 2503.17080, 2507.22264, 2508.04942, 2509.21650, 2512.06281, 2512.10942, 2602.21472, 2603.22953, 2603.26211, 2605.03245, 2605.14530, 2607.23531, 2610.07689, 2611.15238, 2611.31677. All other ids come from search results and are **unchecked**.
 
+**Corrections after phase 2 (2026-12-02).** Phase 2 (`2026-12-02_multimodal_masking_full_map.md`) corrects three points of this note. The text below is left as first written.
+- Section 1: the "+1.2 ImageNet points over CLIP" for FLIP ([snippet]) matches none of FLIP's tables. FLIP's gain at LAION-400M scale comes from the larger batch that masking allows. At an equal batch, 50% masking is level with CLIP (68.5 against 68.6).
+- Table 1: CLIP-PGS's baseline rows repeat Wei et al. (CVPR 2024) to the decimal. The CC12M loss of FLIP against CLIP is therefore one result, not an independent reproduction.
+- Section 3: masked fine-tunes of a pretrained CLIP that report retrieval do exist: MACCO (ACL 2026; a 0.4% retrieval drop [snippet]), IRRA (CVPR 2023, text-to-person retrieval) and MASCOT (2023, video-text retrieval).
+
 ## Summary
 
 1. **How the mask is chosen (Q1).** The newest image-text work picks patches with edges, clusters or text relevance. Measured against random masking at the same compute, the gains are a few points, and only in pre-training from scratch. CLIP-PGS (CVPR 2025) gains 4.6 points of averaged zero-shot accuracy over FLIP at the same 0.5 times training time on CC12M. No 2025 to 2026 paper tests a guided mask while fine-tuning a pretrained CLIP for retrieval.
