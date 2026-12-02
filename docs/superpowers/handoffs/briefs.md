@@ -40,3 +40,11 @@
 - Handoff: docs/superpowers/handoffs/2026-11-25-r1-ppt-handoff.md
 - New chat: tab 'r1 ppt', session 318a20ca-0a9c-4052-aab1-766374e91879
 
+[brief] MultiMAE: r1 decide 4 -> r1 mae lit (2026-12-02 06:24 Amsterdam)
+- Done: nothing yet for this search; earlier notes on masked models exist (latest 2026-11-23).
+- State: decision B of r1 open; the user asked for the newest literature on multimodal masked autoencoders.
+- Next: settle the search's scope with the user (section 4), then run it from the earlier notes onward.
+- Blocked: nothing; the chat needs the user.
+- Handoff: docs/superpowers/handoffs/2026-12-02-r1-mae-lit-handoff.md
+- New chat: tab 'r1 mae lit', session 202dd3b4-4587-49cf-9a7d-533a774bbc8b
+
