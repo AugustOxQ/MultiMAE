@@ -64,3 +64,11 @@
 - Handoff: docs/superpowers/handoffs/2026-12-02-r1-decide-6-handoff.md
 - New chat: tab 'r1 decide 6', session 9b83001d-f3c1-48d6-851c-0f16a7254e92
 
+[brief] MultiMAE: r1 decide 6 -> r1 decide 7 (2026-12-04 12:31 Amsterdam)
+- Done: both follow-up checks of run 1 ran and passed their stop signs; run 1's report holds them (a Codex recomputation agrees).
+- State: run 3 never ran: a container restart on 2026-12-02 at 12:39 stopped its 19:00 launcher. It is ready: about 3.5 h, heavy.
+- Next: queue run 3 at 19:00 today (Friday) or later; then its report and the half-page summary of the three runs.
+- Blocked: the user's reading of runs 1 and 2 (asked, not yet given) and decision B.
+- Handoff: docs/superpowers/handoffs/2026-12-04-r1-decide-7-handoff.md
+- New chat: tab 'r1 decide 7', session 9b397a98-1eaa-4eb2-98fe-17b8741f2c62
+
